@@ -6,7 +6,7 @@ A deduplicated, geo-located dataset of **30,601 public EV charging stations acro
 
 ![India EV charging map](images/site-map.jpg)
 
-Compiled 1 December 2026 - 30,601 stations - 34 states and union territories - 223 operators - 12 sources.
+Compiled 1 December 2026 - 30,601 stations - 34 states and union territories - 224 operators - 12 sources.
 
 ---
 
@@ -103,7 +103,7 @@ The full 34-row table (every state and UT, with per-capita density) is in the da
 
 ### Operators
 
-223 distinct operators appear. The leaders split into oil PSUs (near-100% DC, flat Rs 14/kWh), conglomerates (Tata, Jio-bp, Adani) and pure-play CPOs (ChargeZone, Statiq, Bolt). Ather Grid, the scooter maker's own fast-charge network, is the second-largest by site count; its locator publishes location only, so its power and tariff fields are mostly blank. KSEB (Kerala State Electricity Board) enters the top ten with 1,163 sites; its listing carries no power or connector detail. ChargeZone's station count is an upper bound - its B2C app aggregates roaming partners.
+224 distinct operators appear. The leaders split into oil PSUs (near-100% DC, flat Rs 14/kWh), conglomerates (Tata, Jio-bp, Adani) and pure-play CPOs (ChargeZone, Statiq, Bolt). Ather Grid, the scooter maker's own fast-charge network, is the second-largest by site count; its locator publishes location only, so its power and tariff fields are mostly blank. KSEB (Kerala State Electricity Board) enters the top ten with 1,163 sites; its listing carries no power or connector detail. ChargeZone's station count is an upper bound - its B2C app aggregates roaming partners.
 
 | Operator | Type | Stations | Guns | DC share | Median kW | Rs/kWh | States |
 |----------|------|---------:|-----:|---------:|----------:|-------:|-------:|
