@@ -1,6 +1,6 @@
 # Sources and attribution
 
-This dataset merges nine independent public sources of EV charging station locations in India. Each record keeps the richest field available across the sources that list it, and records the sources in the `sources` column. Counts below are stations listed by each source before deduplication; sites overlap, so they sum to more than the 28,553 merged total.
+This dataset merges twelve independent public sources of EV charging station locations in India. Each record keeps the richest field available across the sources that list it, and records the sources in the `sources` column. Counts below are stations listed by each source before deduplication; sites overlap, so they sum to more than the 30,600 merged total.
 
 | # | Source | What it is | Attribution / license |
 |---|--------|-----------|-----------------------|
@@ -9,10 +9,13 @@ This dataset merges nine independent public sources of EV charging station locat
 | 3 | **ChargeZone** | Aggregator platform (includes several partner networks) | ChargeZone, public listing |
 | 4 | **Ather Grid** | OEM-operated public fast-charge network (Ather Energy) | Ather Energy, public listing |
 | 5 | **Bolt.Earth** | Operator app network (dense two- and three-wheeler charging) | Bolt.Earth, public listing |
-| 6 | **OpenChargeMap** | Community open database | (c) OpenChargeMap contributors, openchargemap.org, CC BY-SA / open API |
-| 7 | **OpenStreetMap** | Crowd-sourced map data (`amenity=charging_station`) | (c) OpenStreetMap contributors, ODbL, openstreetmap.org |
-| 8 | **BESCOM EV Mithra** | Karnataka state-utility charging app | BESCOM, public listing |
-| 9 | **MeeTicket** | Telangana state charging vendor | MeeTicket / Telangana, public listing |
+| 6 | **chargeMOD** | Charging platform network, including the Kerala State Electricity Board (KSEB) public chargers | chargeMOD, public listing |
+| 7 | **OpenChargeMap** | Community open database | (c) OpenChargeMap contributors, openchargemap.org, CC BY-SA / open API |
+| 8 | **OpenStreetMap** | Crowd-sourced map data (`amenity=charging_station`) | (c) OpenStreetMap contributors, ODbL, openstreetmap.org |
+| 9 | **Electriva** | Operator network (residential, public and highway AC/DC charging) | Electriva, public listing |
+| 10 | **BESCOM EV Mithra** | Karnataka state-utility charging app | BESCOM, public listing |
+| 11 | **MeeTicket** | Telangana state charging vendor | MeeTicket / Telangana, public listing |
+| 12 | **Relux Electric** | Operator network (DC fast and highway charging) | Relux Electric, public listing |
 
 ## Reference data (not charging locations)
 
@@ -25,7 +28,7 @@ This dataset merges nine independent public sources of EV charging station locat
 The processing is spatial and deterministic:
 
 1. **Normalise** each source into a common schema (name, operator, coordinates, connectors, power, pricing, access).
-2. **Deduplicate** spatially: stations within 150 m are treated as one site when they are closer than 75 m, or when name/operator agree. The merged record keeps every non-null field and all distinct connectors.
+2. **Deduplicate** spatially: stations within 150 m are treated as one site when they are closer than 75 m (25 m for the chargeMOD, Electriva and Relux Electric feeds, where different operators often share a site), or when name/operator agree. Records at identical coordinates within one source are folded into one site. The merged record keeps every non-null field and all distinct connectors.
 3. **Clean**: null out impossible power values (ceiling 400 kW), remove test and commissioning units, and relocate or drop a small number of coordinates that fall outside India's land boundary.
 4. **Assign** state and district by point-in-polygon against India administrative boundaries.
 
@@ -33,4 +36,4 @@ This repository publishes the resulting dataset and its summary analytics. It do
 
 ## Corrections
 
-The dataset is a snapshot and will contain errors - wrong coordinates, stale status, duplicate sites that slipped the spatial match. Corrections are welcome via the repository issue tracker. A share of stations (52%) is cross-verified by two or more sources, which is the first reliability signal before a site is physically checked.
+The dataset is a snapshot and will contain errors - wrong coordinates, stale status, duplicate sites that slipped the spatial match. Corrections are welcome via the repository issue tracker. A share of stations (50%) is cross-verified by two or more sources, which is the first reliability signal before a site is physically checked.
