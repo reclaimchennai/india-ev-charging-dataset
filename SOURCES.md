@@ -1,6 +1,6 @@
 # Sources and attribution
 
-This dataset merges twelve independent public sources of EV charging station locations in India. Each record keeps the richest field available across the sources that list it, and records the sources in the `sources` column. Counts below are stations listed by each source before deduplication; sites overlap, so they sum to more than the 30,600 merged total.
+This dataset merges twelve independent public sources of EV charging station locations in India. Each record keeps the richest field available across the sources that list it, and records the sources in the `sources` column. Counts below are stations listed by each source before deduplication; sites overlap, so they sum to more than the 30,601 merged total.
 
 | # | Source | What it is | Attribution / license |
 |---|--------|-----------|-----------------------|
@@ -16,6 +16,8 @@ This dataset merges twelve independent public sources of EV charging station loc
 | 10 | **BESCOM EV Mithra** | Karnataka state-utility charging app | BESCOM, public listing |
 | 11 | **MeeTicket** | Telangana state charging vendor | MeeTicket / Telangana, public listing |
 | 12 | **Relux Electric** | Operator network (DC fast and highway charging) | Relux Electric, public listing |
+
+In addition, stations checked in person are added with the source `Field survey`.
 
 ## Reference data (not charging locations)
 

@@ -1,12 +1,12 @@
 # India EV Charging Stations - a single merged dataset
 
-A deduplicated, geo-located dataset of **30,600 public EV charging stations across India**, compiled from twelve independent sources and reconciled into one record per site. Every station carries coordinates; 15,170 are confirmed by two or more sources.
+A deduplicated, geo-located dataset of **30,601 public EV charging stations across India**, compiled from twelve independent sources and reconciled into one record per site. Every station carries coordinates; 15,170 are confirmed by two or more sources.
 
 **Live map: [ev.reclaim.city](https://ev.reclaim.city)** - **Interactive dashboard: [reclaimchennai.github.io/india-ev-charging-dataset](https://reclaimchennai.github.io/india-ev-charging-dataset/)**
 
 ![India EV charging map](images/site-map.jpg)
 
-Compiled 1 December 2026 - 30,600 stations - 34 states and union territories - 223 operators - 12 sources.
+Compiled 1 December 2026 - 30,601 stations - 34 states and union territories - 223 operators - 12 sources.
 
 ---
 
@@ -14,8 +14,8 @@ Compiled 1 December 2026 - 30,600 stations - 34 states and union territories - 2
 
 | File | Rows | Description |
 |------|------|-------------|
-| [`data/charging_stations.csv`](data/charging_stations.csv) | 30,600 | The full dataset, one row per station. |
-| [`data/charging_stations.json`](data/charging_stations.json) | 30,600 | The same records as JSON, with structured connector arrays. |
+| [`data/charging_stations.csv`](data/charging_stations.csv) | 30,601 | The full dataset, one row per station. |
+| [`data/charging_stations.json`](data/charging_stations.json) | 30,601 | The same records as JSON, with structured connector arrays. |
 | [`dashboard.html`](dashboard.html) | - | A self-contained analytics dashboard. Also [live here](https://reclaimchennai.github.io/india-ev-charging-dataset/). |
 
 The dashboard is also published as pictures and tables below.
@@ -63,7 +63,7 @@ Twelve independent sources were merged. Each is attributed; see [SOURCES.md](SOU
 | MeeTicket | State vendor (Telangana) | 77 |
 | Relux Electric | Operator network | 67 |
 
-Sites overlap across sources, so the listed counts sum to more than the merged total. 55,330 raw records collapsed to 30,600 unique stations - 24,730 duplicates and out-of-scope records removed by spatial deduplication and cleaning.
+Stations checked in person are added as a field survey source (currently 1: Panjab University UIET, Chandigarh, a Zenergize 60 kW DC and 22 kW AC site seen on 21 November 2026). Sites overlap across sources, so the listed counts sum to more than the merged total. 55,331 raw records collapsed to 30,601 unique stations - 24,730 duplicates and out-of-scope records removed by spatial deduplication and cleaning.
 
 ---
 
@@ -71,7 +71,7 @@ Sites overlap across sources, so the listed counts sum to more than the merged t
 
 ### How it compares to the official national count
 
-Government counts of operational Public Charging Stations (PCS): 16,348 at March 2024 (BEE), about 26,367 by April 2025, and 29,277 by mid-2025 (Ministry of Power). This dataset finds **30,600** - about 105% of the mid-2025 figure, above every published official count, and above the March-2024 count in 29 of 34 states.
+Government counts of operational Public Charging Stations (PCS): 16,348 at March 2024 (BEE), about 26,367 by April 2025, and 29,277 by mid-2025 (Ministry of Power). This dataset finds **30,601** - about 105% of the mid-2025 figure, above every published official count, and above the March-2024 count in 29 of 34 states.
 
 ![Coverage vs official count](images/dashboard-reality-check.png)
 
@@ -124,7 +124,7 @@ The full 34-row table (every state and UT, with per-capita density) is in the da
 
 ### Speed, capacity and connectors
 
-Among stations that publish power, DC fast (25-60 kW) dominates, built around the CCS2 connector. Of 35,418 charge points whose current type is published, 62% are DC.
+Among stations that publish power, DC fast (25-60 kW) dominates, built around the CCS2 connector. Of 35,421 charge points whose current type is published, 62% are DC.
 
 ![Speed, capacity and connectors](images/dashboard-speed-connectors.png)
 
@@ -142,7 +142,7 @@ Across 10,451 priced stations the median is Rs 21/kWh. The distribution is bimod
 
 ## Method
 
-- **Merge.** 55,330 raw records collapsed to 30,600 by spatial deduplication: sites within 150 m treated as one when closer than 75 m (25 m for the chargeMOD, Electriva and Relux Electric feeds) or when name/operator agree; every non-null field and connector kept from the richest source.
+- **Merge.** 55,331 raw records collapsed to 30,601 by spatial deduplication: sites within 150 m treated as one when closer than 75 m (25 m for the chargeMOD, Electriva and Relux Electric feeds) or when name/operator agree; every non-null field and connector kept from the richest source.
 - **Cleaning.** Junk power values nulled (ceiling 400 kW), test and commissioning units removed, and a small number of out-of-land or out-of-country coordinates relocated or dropped against India admin boundaries.
 - **Geocoding of admin units.** State and district assigned by point-in-polygon against India administrative boundaries.
 - **Cross-verification.** 15,170 stations (50%) appear in two or more independent sources.
@@ -165,6 +165,6 @@ Attribution: *EV Charge India dataset - ev.reclaim.city*, incorporating data fro
 
 ### How to cite
 
-> EV Charge India (2026). *India EV Charging Stations - a merged dataset of 30,600 public charging stations.* ev.reclaim.city.
+> EV Charge India (2026). *India EV Charging Stations - a merged dataset of 30,601 public charging stations.* ev.reclaim.city.
 
 Maintained by Reclaim Chennai. Issues and corrections welcome.
