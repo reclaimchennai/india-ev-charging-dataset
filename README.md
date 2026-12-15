@@ -1,5 +1,7 @@
 # India EV Charging Stations - a single merged dataset
 
+[![On GitHub's Eye View](https://img.shields.io/badge/on-GitHub's_Eye_View-39d0ff)](https://johnnythetank.github.io/githubs-eye-view/#layers=india-ev-chargers)
+
 A deduplicated, geo-located dataset of **30,601 public EV charging stations across India**, compiled from twelve independent sources and reconciled into one record per site. Every station carries coordinates; 15,170 are confirmed by two or more sources.
 
 **Live map: [ev.reclaim.city](https://ev.reclaim.city)** - **Interactive dashboard: [reclaimchennai.github.io/india-ev-charging-dataset](https://reclaimchennai.github.io/india-ev-charging-dataset/)**
